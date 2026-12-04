@@ -141,7 +141,11 @@ except Exception as exc:
 
 st.markdown("### Flower measurements")
 st.caption("Enter measurements in centimetres (cm). All four values must be positive.")
+import sklearn
+import joblib
 
+st.write("Scikit-learn version:", sklearn.__version__)
+st.write("Joblib version:", joblib.__version__)
 with st.form("iris_input_form"):
     left, right = st.columns(2)
     with left:
